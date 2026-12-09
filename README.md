@@ -8,6 +8,7 @@ Ovaj repozitorij sadrži ekonometrijske skupove podataka u Stata (`.dta`) format
 | --- | :---: | --- |
 | [`wooldridge/`](https://github.com/vincus27/OAE/tree/main/wooldridge) | 115 | Skupovi podataka (`.dta`) iz udžbenika Jeffrey M. Wooldridge, *Introductory Econometrics: A Modern Approach* (izvezeno iz R paketa [`wooldridge`](https://justinmshea.github.io/wooldridge/) v1.4.7). |
 | [`poe/`](https://github.com/vincus27/OAE/tree/main/poe) | 158 | Skupovi podataka (`.dta`) iz udžbenika R. Carter Hill, William E. Griffiths i Guay C. Lim, *Principles of Econometrics, 5th Edition* (PoE5). |
+| [`sem_zadatak26_27/`](https://github.com/vincus27/OAE/tree/main/sem_zadatak26_27) | 13 (+ primjer) | Skupovi podataka za seminarski zadatak iz Osnova ekonometrije, ak. god. 2026./27., i baza za primjer iz uputa (FIFA 23). Opis baza, izvori i način učitavanja u [`sem_zadatak26_27/README.md`](https://github.com/vincus27/OAE/blob/main/sem_zadatak26_27/README.md). |
 | Root repozitorija (`/`) | 6 | Dodatni skupovi podataka za nastavu i vježbe: `arrivals.dta`, `eu_panel.dta`, `gorivo.dta`, `msi-turizam.xlsx`, `sbaza.dta`, `zupanije.dta`. |
 
 ### Osnovni URL-ovi za izravno učitavanje
@@ -16,6 +17,7 @@ Zamijenite `<naziv>` imenom željenog skupa podataka (bez ekstenzije, malim slov
 
 - **Wooldridge:** `https://raw.githubusercontent.com/vincus27/OAE/main/wooldridge/<naziv>.dta`
 - **PoE5:** `https://raw.githubusercontent.com/vincus27/OAE/main/poe/<naziv>.dta`
+- **Seminarski zadatak 2026./27.:** `https://raw.githubusercontent.com/vincus27/OAE/main/sem_zadatak26_27/<naziv>.dta`
 - **Ostale datoteke u rootu:** `https://raw.githubusercontent.com/vincus27/OAE/main/<datoteka>`
 
 ---
